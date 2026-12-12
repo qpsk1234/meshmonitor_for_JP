@@ -37,6 +37,7 @@ export const AVAILABLE_LANGUAGES = [
   { code: 'zh_Hant', name: 'Chinese (Traditional)', nativeName: '繁體中文' },
   { code: 'pl', name: 'Polish', nativeName: 'Polski' },
   { code: 'id', name: 'Indonesian', nativeName: 'Bahasa Indonesia' },
+  { code: 'ja', name: 'Japanese', nativeName: '日本語' },
 ];
 
 // Bound before init so the language restored from localStorage during init
